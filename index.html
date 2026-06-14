@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA Vision Pro - The Future of Augmented Reality</title>
+  <meta name="description" content="Experience the flawless convergence of physical reality and digital spatial computing with AURA Vision Pro mixed reality headset.">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- 1. NAVBAR -->
+  <nav class="glass-subtle" id="main-nav">
+    <div class="nav-left">
+      <a href="#" class="brand-logo" style="font-family: var(--font-serif); font-weight: 700; font-size: 1.5rem; letter-spacing: 0.1em; color: var(--text-primary); text-decoration: none;">AURA</a>
+    </div>
+    <div class="nav-center">
+      <a href="#hardware" class="nav-link">Hardware</a>
+      <a href="#audio" class="nav-link">Spatial Audio</a>
+      <a href="#specs" class="nav-link">Specs</a>
+    </div>
+    <div class="nav-right">
+      <a href="#cta" class="glass-strong btn-text" style="padding: 12px 28px; border-radius: 8px; text-decoration: none; color: var(--text-primary); font-size: 0.8rem;">Pre-Order</a>
+    </div>
+  </nav>
+
+  <!-- 2. HERO SECTION -->
+  <section class="hero">
+    <div class="hero-bg-vignette"></div>
+    <div class="hero-glow-layer"></div>
+    
+    <div class="hero-content">
+      <span class="eyebrow hero-eyebrow" style="display: inline-block; margin-bottom: 24px;">Welcome to AURA</span>
+      <h1 class="hero-title">The future of augmented reality is <span>already here</span></h1>
+      <p class="hero-subtitle">Experience a flawless convergence of physical reality and digital spatial computing. Engineered for those who seek the extraordinary.</p>
+      <div class="hero-cta-group">
+        <a href="#hardware" class="glass-strong btn-text" style="padding: 18px 40px; color: var(--text-primary); border-radius: 50px; font-size: 0.85rem;">Explore Hardware</a>
+        <a href="#cta" class="btn-text" style="padding: 18px 40px; color: var(--accent-color); border-radius: 50px; font-size: 0.85rem; border: 1px solid rgba(212, 175, 122, 0.3); background: rgba(0,0,0,0.2);">Pre-Order $3,500</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. THE HARDWARE PINNED CANVAS EXPLOSION -->
+  <section id="hardware" class="canvas-container">
+    <div class="canvas-sticky">
+      <!-- Dynamic Pre-rendered Frame Target Canvas -->
+      <canvas id="hero-3d-sequence" width="1920" height="1080"></canvas>
+      
+      <!-- Overlay HUD Text elements triggered by exact frame coordinates -->
+      <div class="hud-annotation hud-left" id="hud-visor">
+        <span class="eyebrow">Layer 01</span>
+        <h3>Refractive Curved Visor</h3>
+        <p>A single piece of three-dimensionally formed laminated glass acting as an optical surface for external camera tracking and spatial transparency displays.</p>
+      </div>
+      
+      <div class="hud-annotation hud-right" id="hud-displays">
+        <span class="eyebrow">Layer 02</span>
+        <h3>Dual Micro-OLED 8K</h3>
+        <p>Over 44 million pixels combined to deliver breathtaking clarity, absolute color fidelity, and unprecedented pixel density that surpasses human eye limits.</p>
+      </div>
+
+      <div class="hud-annotation hud-left" id="hud-audio">
+        <span class="eyebrow">Layer 03</span>
+        <h3>Spatial Audio Bands</h3>
+        <p>Dual-driver acoustic pods positioned close to your ears, delivering rich spatialized sound that integrates seamlessly with real-world dimensions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SPATIAL AUDIO GALLERY (Horizontal Scroll Panel) -->
+  <section id="audio" class="horizontal-container">
+    <div class="horizontal-sticky">
+      <div class="horizontal-scroll-track">
+        
+        <!-- Panel 01: Gaming -->
+        <div class="horizontal-panel">
+          <div class="panel-content">
+            <span class="eyebrow">Soundscapes</span>
+            <h2>Hyper-Reactive Gaming</h2>
+            <p>Dynamic ray-traced audio that responds to your micro-movements. Hear enemies creep up behind you with millimeter acoustic accuracy, creating a completely immersive gaming arena.</p>
+          </div>
+          <div class="panel-media">
+            <div class="media-overlay" style="background: linear-gradient(45deg, rgba(99,102,241,0.2), transparent);"></div>
+            <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1200&q=80" alt="Gaming in AURA" />
+          </div>
+        </div>
+        
+        <!-- Panel 02: Cinema -->
+        <div class="horizontal-panel" style="background: #0e0e0e;">
+          <div class="panel-content">
+            <span class="eyebrow">Acoustics</span>
+            <h2>True Cinematic Scale</h2>
+            <p>Transform any space into a private 100-foot IMAX theater with Dolby Atmos spatial mapping that anchors sound directly to the physical geometry of your room.</p>
+          </div>
+          <div class="panel-media">
+            <div class="media-overlay" style="background: linear-gradient(45deg, rgba(212,175,122,0.15), transparent);"></div>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="Cinema in AURA" />
+          </div>
+        </div>
+
+        <!-- Panel 03: Workspace -->
+        <div class="horizontal-panel">
+          <div class="panel-content">
+            <span class="eyebrow">Isolation</span>
+            <h2>Infinite Silent Workspace</h2>
+            <p>Active acoustic cancellation isolates background ambient noise while amplifying the virtual interfaces floating effortlessly in front of you. Work in complete cognitive focus.</p>
+          </div>
+          <div class="panel-media">
+            <div class="media-overlay" style="background: linear-gradient(45deg, rgba(255,255,255,0.05), transparent);"></div>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Workspace in AURA" />
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TECHNICAL SPECIFICATIONS GRID -->
+  <section id="specs" class="specs-section">
+    <div class="section-header">
+      <span class="eyebrow">Uncompromised Performance</span>
+      <h2>Technical Sovereignty</h2>
+    </div>
+    
+    <div class="specs-grid">
+      <!-- Card 1 -->
+      <div class="glass-subtle spec-card">
+        <div class="card-glow" style="background: var(--indigo-radial-glow);"></div>
+        <div class="spec-icon">8K</div>
+        <h3>Dual Micro-OLED</h3>
+        <p>Unrivaled visual density delivering ultra-crisp resolution that surpasses human visual acuity thresholds, rendering virtual screens with reality-grade clarity.</p>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="glass-subtle spec-card">
+        <div class="card-glow" style="background: var(--gold-radial-glow);"></div>
+        <div class="spec-icon">12ms</div>
+        <h3>Zero Latency Engine</h3>
+        <p>Custom-engineered co-processors streaming multi-camera feeds instantly. Reduces system pipeline latency to near-zero, eliminating motion sickness entirely.</p>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="glass-subtle spec-card">
+        <div class="card-glow" style="background: var(--indigo-radial-glow);"></div>
+        <div class="spec-icon">👁️</div>
+        <h3>Dynamic Foveated Tracking</h3>
+        <p>High-speed infrared tracking cameras analyze gaze vectors, rendering only where you look at maximum fidelity while saving rendering pipeline power elsewhere.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CINEMATIC CALL TO ACTION -->
+  <section id="cta" class="cta-section">
+    <div class="cta-bg-video">
+      <video autoplay loop muted playsinline>
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-laser-lights-background-32115-large.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="cta-overlay"></div>
+    
+    <div class="cta-content">
+      <span class="eyebrow" style="color: var(--accent-color);">Limited Allocation</span>
+      <h2>Secure Your Window Into Tomorrow</h2>
+      <p>Pre-orders for Batch 01 are now officially open. Shipping globally Spring 2026.</p>
+      <a href="#" class="glass-strong btn-text" style="padding: 24px 60px; font-size: 1rem; color: var(--text-primary); text-decoration: none; display: inline-block; border-radius: 50px;">Pre-Order Now — $3,500</a>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-info">
+        <h3>AURA</h3>
+        <p>Pushing the boundaries of spatial display technology, optical physics, and immersive computational engineering.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Discover</h4>
+        <ul>
+          <li><a href="#hardware">Hardware</a></li>
+          <li><a href="#audio">Optics</a></li>
+          <li><a href="#specs">Developer SDK</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Pressroom</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Receive exclusive engineering logs and priority release announcements.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AURA Inc. All rights reserved.</p>
+      <p>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <!-- SplitType for Text Splitting -->
+  <script src="https://unpkg.com/split-type"></script>
+  
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
